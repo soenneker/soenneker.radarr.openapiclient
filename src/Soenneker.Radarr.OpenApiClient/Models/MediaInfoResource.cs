@@ -27,6 +27,8 @@ namespace Soenneker.Radarr.OpenApiClient.Models
             else if (parseNode.GetChildNode("audioLanguages") is { } nullNodeAudioLanguages && nullNodeAudioLanguages.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioLanguages = null;
             if (parseNode.GetChildNode("audioStreamCount") is null) { _explicitNullValueAudioStreamCount = default!; _explicitNullProperties?.Remove("audioStreamCount"); }
             else if (parseNode.GetChildNode("audioStreamCount") is { } nullNodeAudioStreamCount && nullNodeAudioStreamCount.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioStreamCount = null;
+            if (parseNode.GetChildNode("audioStreams") is null) { _explicitNullValueAudioStreams = default!; _explicitNullProperties?.Remove("audioStreams"); }
+            else if (parseNode.GetChildNode("audioStreams") is { } nullNodeAudioStreams && nullNodeAudioStreams.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) AudioStreams = null;
             if (parseNode.GetChildNode("id") is null) { _explicitNullValueId = default!; _explicitNullProperties?.Remove("id"); }
             else if (parseNode.GetChildNode("id") is { } nullNodeId && nullNodeId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Id = null;
             if (parseNode.GetChildNode("resolution") is null) { _explicitNullValueResolution = default!; _explicitNullProperties?.Remove("resolution"); }
@@ -37,6 +39,8 @@ namespace Soenneker.Radarr.OpenApiClient.Models
             else if (parseNode.GetChildNode("scanType") is { } nullNodeScanType && nullNodeScanType.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) ScanType = null;
             if (parseNode.GetChildNode("subtitles") is null) { _explicitNullValueSubtitles = default!; _explicitNullProperties?.Remove("subtitles"); }
             else if (parseNode.GetChildNode("subtitles") is { } nullNodeSubtitles && nullNodeSubtitles.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Subtitles = null;
+            if (parseNode.GetChildNode("subtitleStreams") is null) { _explicitNullValueSubtitleStreams = default!; _explicitNullProperties?.Remove("subtitleStreams"); }
+            else if (parseNode.GetChildNode("subtitleStreams") is { } nullNodeSubtitleStreams && nullNodeSubtitleStreams.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) SubtitleStreams = null;
             if (parseNode.GetChildNode("videoBitDepth") is null) { _explicitNullValueVideoBitDepth = default!; _explicitNullProperties?.Remove("videoBitDepth"); }
             else if (parseNode.GetChildNode("videoBitDepth") is { } nullNodeVideoBitDepth && nullNodeVideoBitDepth.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) VideoBitDepth = null;
             if (parseNode.GetChildNode("videoBitrate") is null) { _explicitNullValueVideoBitrate = default!; _explicitNullProperties?.Remove("videoBitrate"); }
@@ -52,12 +56,15 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         }
 
         /// <summary>The audioBitrate property</summary>
+        [Obsolete("")]
         public long? AudioBitrate { get => _explicitNullValueAudioBitrate; set { _explicitNullValueAudioBitrate = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioBitrate"); else _explicitNullProperties?.Remove("audioBitrate"); } }
         private long? _explicitNullValueAudioBitrate = default!;
         /// <summary>The audioChannels property</summary>
+        [Obsolete("")]
         public double? AudioChannels { get => _explicitNullValueAudioChannels; set { _explicitNullValueAudioChannels = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioChannels"); else _explicitNullProperties?.Remove("audioChannels"); } }
         private double? _explicitNullValueAudioChannels = default!;
         /// <summary>The audioCodec property</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AudioCodec { get => _explicitNullValueAudioCodec; set { _explicitNullValueAudioCodec = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioCodec"); else _explicitNullProperties?.Remove("audioCodec"); } }
@@ -68,6 +75,7 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         private string _explicitNullValueAudioCodec = default!;
 #endif
         /// <summary>The audioLanguages property</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? AudioLanguages { get => _explicitNullValueAudioLanguages; set { _explicitNullValueAudioLanguages = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioLanguages"); else _explicitNullProperties?.Remove("audioLanguages"); } }
@@ -78,8 +86,19 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         private string _explicitNullValueAudioLanguages = default!;
 #endif
         /// <summary>The audioStreamCount property</summary>
+        [Obsolete("")]
         public int? AudioStreamCount { get => _explicitNullValueAudioStreamCount; set { _explicitNullValueAudioStreamCount = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioStreamCount"); else _explicitNullProperties?.Remove("audioStreamCount"); } }
         private int? _explicitNullValueAudioStreamCount = default!;
+        /// <summary>The audioStreams property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource>? AudioStreams { get => _explicitNullValueAudioStreams; set { _explicitNullValueAudioStreams = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioStreams"); else _explicitNullProperties?.Remove("audioStreams"); } }
+        private List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource>? _explicitNullValueAudioStreams = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource> AudioStreams { get => _explicitNullValueAudioStreams; set { _explicitNullValueAudioStreams = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("audioStreams"); else _explicitNullProperties?.Remove("audioStreams"); } }
+        private List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource> _explicitNullValueAudioStreams = default!;
+#endif
         /// <summary>The id property</summary>
         public int? Id { get => _explicitNullValueId; set { _explicitNullValueId = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("id"); else _explicitNullProperties?.Remove("id"); } }
         private int? _explicitNullValueId = default!;
@@ -114,6 +133,7 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         private string _explicitNullValueScanType = default!;
 #endif
         /// <summary>The subtitles property</summary>
+        [Obsolete("")]
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public string? Subtitles { get => _explicitNullValueSubtitles; set { _explicitNullValueSubtitles = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subtitles"); else _explicitNullProperties?.Remove("subtitles"); } }
@@ -122,6 +142,16 @@ namespace Soenneker.Radarr.OpenApiClient.Models
 #else
         public string Subtitles { get => _explicitNullValueSubtitles; set { _explicitNullValueSubtitles = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subtitles"); else _explicitNullProperties?.Remove("subtitles"); } }
         private string _explicitNullValueSubtitles = default!;
+#endif
+        /// <summary>The subtitleStreams property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource>? SubtitleStreams { get => _explicitNullValueSubtitleStreams; set { _explicitNullValueSubtitleStreams = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subtitleStreams"); else _explicitNullProperties?.Remove("subtitleStreams"); } }
+        private List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource>? _explicitNullValueSubtitleStreams = default!;
+#nullable restore
+#else
+        public List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource> SubtitleStreams { get => _explicitNullValueSubtitleStreams; set { _explicitNullValueSubtitleStreams = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subtitleStreams"); else _explicitNullProperties?.Remove("subtitleStreams"); } }
+        private List<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource> _explicitNullValueSubtitleStreams = default!;
 #endif
         /// <summary>The videoBitDepth property</summary>
         public int? VideoBitDepth { get => _explicitNullValueVideoBitDepth; set { _explicitNullValueVideoBitDepth = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("videoBitDepth"); else _explicitNullProperties?.Remove("videoBitDepth"); } }
@@ -178,17 +208,19 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(16)
+            return new Dictionary<string, Action<IParseNode>>(18)
             {
                 { "audioBitrate", n => { AudioBitrate = n.GetLongValue(); } },
                 { "audioChannels", n => { AudioChannels = n.GetDoubleValue(); } },
                 { "audioCodec", n => { AudioCodec = n.GetStringValue(); } },
                 { "audioLanguages", n => { AudioLanguages = n.GetStringValue(); } },
                 { "audioStreamCount", n => { AudioStreamCount = n.GetIntValue(); } },
+                { "audioStreams", n => { AudioStreams = n.GetCollectionOfObjectValues<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource>(global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "id", n => { Id = n.GetIntValue(); } },
                 { "resolution", n => { Resolution = n.GetStringValue(); } },
                 { "runTime", n => { RunTime = n.GetStringValue(); } },
                 { "scanType", n => { ScanType = n.GetStringValue(); } },
+                { "subtitleStreams", n => { SubtitleStreams = n.GetCollectionOfObjectValues<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource>(global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource.CreateFromDiscriminatorValue)?.AsList(); } },
                 { "subtitles", n => { Subtitles = n.GetStringValue(); } },
                 { "videoBitDepth", n => { VideoBitDepth = n.GetIntValue(); } },
                 { "videoBitrate", n => { VideoBitrate = n.GetLongValue(); } },
@@ -210,11 +242,13 @@ namespace Soenneker.Radarr.OpenApiClient.Models
             writer.WriteStringValue("audioCodec", AudioCodec);
             writer.WriteStringValue("audioLanguages", AudioLanguages);
             writer.WriteIntValue("audioStreamCount", AudioStreamCount);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoAudioStreamResource>("audioStreams", AudioStreams);
             writer.WriteIntValue("id", Id);
             writer.WriteStringValue("resolution", Resolution);
             writer.WriteStringValue("runTime", RunTime);
             writer.WriteStringValue("scanType", ScanType);
             writer.WriteStringValue("subtitles", Subtitles);
+            writer.WriteCollectionOfObjectValues<global::Soenneker.Radarr.OpenApiClient.Models.MediaInfoSubtitleStreamResource>("subtitleStreams", SubtitleStreams);
             writer.WriteIntValue("videoBitDepth", VideoBitDepth);
             writer.WriteLongValue("videoBitrate", VideoBitrate);
             writer.WriteStringValue("videoCodec", VideoCodec);
