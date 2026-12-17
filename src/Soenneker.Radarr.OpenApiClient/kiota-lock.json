@@ -2,7 +2,7 @@
   "descriptionHash": "0458EE673AA4A3376F1A7841B97BF52D2EA72AF952C1DC948DF4B11B95325CDD2BF3A5616C4633621312445A671A95A29545EE2FFFF071FEEA82783E333BEF40",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "RadarrOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Radarr.OpenApiClient",
