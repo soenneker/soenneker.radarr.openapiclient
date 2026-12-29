@@ -111,6 +111,8 @@ namespace Soenneker.Radarr.OpenApiClient.Models
             else if (parseNode.GetChildNode("tmdbId") is { } nullNodeTmdbId && nullNodeTmdbId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) TmdbId = null;
             if (parseNode.GetChildNode("website") is null) { _explicitNullValueWebsite = default!; _explicitNullProperties?.Remove("website"); }
             else if (parseNode.GetChildNode("website") is { } nullNodeWebsite && nullNodeWebsite.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Website = null;
+            if (parseNode.GetChildNode("wikidataId") is null) { _explicitNullValueWikidataId = default!; _explicitNullProperties?.Remove("wikidataId"); }
+            else if (parseNode.GetChildNode("wikidataId") is { } nullNodeWikidataId && nullNodeWikidataId.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) WikidataId = null;
             if (parseNode.GetChildNode("year") is null) { _explicitNullValueYear = default!; _explicitNullProperties?.Remove("year"); }
             else if (parseNode.GetChildNode("year") is { } nullNodeYear && nullNodeYear.GetObjectValue<global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode>(global::Microsoft.Kiota.Abstractions.Serialization.UntypedNode.CreateFromDiscriminatorValue) is null or global::Microsoft.Kiota.Abstractions.Serialization.UntypedNull) Year = null;
             if (parseNode.GetChildNode("youTubeTrailerId") is null) { _explicitNullValueYouTubeTrailerId = default!; _explicitNullProperties?.Remove("youTubeTrailerId"); }
@@ -447,6 +449,16 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         public string Website { get => _explicitNullValueWebsite; set { _explicitNullValueWebsite = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("website"); else _explicitNullProperties?.Remove("website"); } }
         private string _explicitNullValueWebsite = default!;
 #endif
+        /// <summary>The wikidataId property</summary>
+#if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
+#nullable enable
+        public string? WikidataId { get => _explicitNullValueWikidataId; set { _explicitNullValueWikidataId = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wikidataId"); else _explicitNullProperties?.Remove("wikidataId"); } }
+        private string? _explicitNullValueWikidataId = default!;
+#nullable restore
+#else
+        public string WikidataId { get => _explicitNullValueWikidataId; set { _explicitNullValueWikidataId = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("wikidataId"); else _explicitNullProperties?.Remove("wikidataId"); } }
+        private string _explicitNullValueWikidataId = default!;
+#endif
         /// <summary>The year property</summary>
         public int? Year { get => _explicitNullValueYear; set { _explicitNullValueYear = value; if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("year"); else _explicitNullProperties?.Remove("year"); } }
         private int? _explicitNullValueYear = default!;
@@ -476,7 +488,7 @@ namespace Soenneker.Radarr.OpenApiClient.Models
         /// <returns>A IDictionary&lt;string, Action&lt;IParseNode&gt;&gt;</returns>
         public virtual IDictionary<string, Action<IParseNode>> GetFieldDeserializers()
         {
-            return new Dictionary<string, Action<IParseNode>>(49)
+            return new Dictionary<string, Action<IParseNode>>(50)
             {
                 { "addOptions", n => { AddOptions = n.GetObjectValue<global::Soenneker.Radarr.OpenApiClient.Models.AddMovieOptions>(global::Soenneker.Radarr.OpenApiClient.Models.AddMovieOptions.CreateFromDiscriminatorValue); } },
                 { "added", n => { Added = n.GetDateTimeOffsetValue(); } },
@@ -525,6 +537,7 @@ namespace Soenneker.Radarr.OpenApiClient.Models
                 { "titleSlug", n => { TitleSlug = n.GetStringValue(); } },
                 { "tmdbId", n => { TmdbId = n.GetIntValue(); } },
                 { "website", n => { Website = n.GetStringValue(); } },
+                { "wikidataId", n => { WikidataId = n.GetStringValue(); } },
                 { "year", n => { Year = n.GetIntValue(); } },
                 { "youTubeTrailerId", n => { YouTubeTrailerId = n.GetStringValue(); } },
             };
@@ -583,6 +596,7 @@ namespace Soenneker.Radarr.OpenApiClient.Models
             writer.WriteStringValue("titleSlug", TitleSlug);
             writer.WriteIntValue("tmdbId", TmdbId);
             writer.WriteStringValue("website", Website);
+            writer.WriteStringValue("wikidataId", WikidataId);
             writer.WriteIntValue("year", Year);
             writer.WriteStringValue("youTubeTrailerId", YouTubeTrailerId);if (_explicitNullProperties != null) foreach (string name in _explicitNullProperties) writer.WriteNullValue(name);
             

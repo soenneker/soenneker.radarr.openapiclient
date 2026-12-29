@@ -3,6 +3,7 @@
 using Microsoft.Kiota.Abstractions.Extensions;
 using Microsoft.Kiota.Abstractions.Serialization;
 using Microsoft.Kiota.Abstractions;
+using Soenneker.Radarr.OpenApiClient.Logout.Backchannel;
 using System.Collections.Generic;
 using System.IO;
 using System.Threading.Tasks;
@@ -16,6 +17,11 @@ namespace Soenneker.Radarr.OpenApiClient.Logout
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class LogoutRequestBuilder : BaseRequestBuilder
     {
+        /// <summary>The backchannel property</summary>
+        public global::Soenneker.Radarr.OpenApiClient.Logout.Backchannel.BackchannelRequestBuilder Backchannel
+        {
+            get => new global::Soenneker.Radarr.OpenApiClient.Logout.Backchannel.BackchannelRequestBuilder(PathParameters, RequestAdapter);
+        }
         /// <summary>
         /// Instantiates a new <see cref="global::Soenneker.Radarr.OpenApiClient.Logout.LogoutRequestBuilder"/> and sets the default values.
         /// </summary>
